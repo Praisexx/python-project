@@ -1,0 +1,15 @@
+2026-03-28 09:15:02 INFO auth-service RequestID=abc123 ResponseTime=120ms User login successful
+2026-03-28 09:15:05 ERROR payment-service RequestID=abc124 ResponseTime=950ms Payment timeout
+2026-03-28 09:15:10 WARNING inventory-service RequestID=abc125 ResponseTime=400ms Low stock sync delay
+2026-03-28 09:15:15 INFO auth-service RequestID=abc126 ResponseTime=110ms Password reset initiated
+2026-03-28 09:15:20 ERROR payment-service RequestID=abc127 ResponseTime=870ms Payment gateway connection refused
+2026-03-28 09:15:25 ERROR payment-service RequestID=abc128 ResponseTime=820ms Duplicate transaction detected
+2026-03-28 09:15:30 INFO user-service RequestID=abc129 ResponseTime=95ms Profile update successful
+2026-03-28 09:15:35 WARNING auth-service RequestID=abc130 ResponseTime=310ms Token expiry approaching
+2026-03-28 09:15:40 ERROR inventory-service RequestID=abc131 ResponseTime=760ms Stock level fetch failed
+2026-03-28 09:15:45 INFO user-service RequestID=abc132 ResponseTime=88ms User account created
+2026-03-28 09:15:50 WARNING payment-service RequestID=abc133 ResponseTime=500ms Slow payment processor response
+2026-03-28 09:15:55 ERROR auth-service RequestID=abc134 ResponseTime=200ms Invalid token signature
+2026-03-28 09:16:00 INFO inventory-service RequestID=abc135 ResponseTime=150ms Inventory sync completed
+2026-03-28 09:16:05 ERROR payment-service RequestID=abc136 ResponseTime=910ms Payment service unavailable
+2026-03-28 09:16:10 INFO user-service RequestID=abc137 ResponseTime=77ms Session refreshed
